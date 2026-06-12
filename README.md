@@ -2,6 +2,8 @@
 
 AI-powered blood donor matching platform built for the **Blood Warriors NGO** hackathon. CommitMatch connects thalassemia patients with the right blood donors at the right time — using commitment scoring, donation rhythm prediction, and WhatsApp-based outreach to turn "maybe" donors into confirmed life-savers.
 
+![CommitMatch Demo](./demo/demo.gif)
+
 ---
 
 ## What it does
